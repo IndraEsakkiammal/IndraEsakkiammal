@@ -1,25 +1,15 @@
-
 <h1 align="center">Hello, World! 👋</h1>
 
-<table>
-<tr>
-<td width="75%" valign="middle">
+<img align="right" src="./casual.jpg" width="110" alt="Programmer illustration" />
 
-<h2>I'm Indra Esakkiammal R.</h2>
+<h2 align="center">I'm Indra Esakkiammal R.</h2>
 
-<p>
-An aspiring software engineer turning curiosity into code
-and logic into solutions.
+<p align="center">
+  An aspiring software engineer turning curiosity into code
+  and logic into solutions.
 </p>
 
-</td>
-<td width="25%" align="center" valign="middle">
-
-<img src="./casual.jpg" width="150" alt="Programmer girl illustration"/>
-
-</td>
-</tr>
-</table>
+<br clear="right" />
 
 <p align="center">
   <img src="https://img.shields.io/badge/ASPIRING-SOFTWARE%20ENGINEER-2563EB?style=for-the-badge"/>
@@ -64,6 +54,9 @@ My professional experience in data extraction and quality validation, combined w
 **RFID-Based Automated Billing System**
 
 An automated shopping and billing system designed to simplify the supermarket checkout experience using RFID technology.
+<img src="./Animated Smart Trolley Checkout Sequence.gif"
+     width="100%"
+     alt="Smart Trolley animation" />
 
 **Key Features**
 
