@@ -2,10 +2,10 @@
 
 <img align="right" src="./casual.jpg" width="110" alt="Programmer illustration" />
 
-<h2 align="center">I'm Indra Esakkiammal R.</h2>
+<h2 align="center">I'm Indra Esakkiammal R </h2>
 
 <p align="center">
-  An aspiring software engineer turning curiosity into code
+  An aspiring software engineer turning curiosity into code 
   and logic into solutions.
 </p>
 
