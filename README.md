@@ -16,7 +16,9 @@
 
 <!-- ================= ABOUT ================= -->
 
-<h2>01. About Me</h2>
+<h2>
+  <img src="https://img.shields.io/badge/01-ABOUT%20ME-7C3AED?style=flat-square"/>
+  ✨ About Me</h2>
 
 I'm a BCA graduate currently pursuing my MCA at the University of Madras, with a growing interest in software engineering.
 
@@ -31,7 +33,10 @@ My professional experience in data extraction and quality validation, combined w
 
 <!-- ================= TECH STACK ================= -->
 
-<h2>02. Technologies & Tools</h2>
+<h2>
+  <img src="https://img.shields.io/badge/02-TECH%20STACK-0891B2?style=flat-square"/>
+  🛠️ Technologies & Tools
+</h2>
 
 <p>
   <img src="https://skillicons.dev/icons?i=java,html,css,mysql,arduino,vscode" alt="Technologies and tools" />
@@ -42,7 +47,10 @@ My professional experience in data extraction and quality validation, combined w
 <!-- ================= PROJECTS ================= -->
 
 
-<h2>🚀 03. Featured Project</h2>
+<h2>
+  <img src="https://img.shields.io/badge/03-PROJECTS-0D9488?style=flat-square"/>
+  🚀 Featured Project
+</h2>
 
 <img align="right"
      src="./Animated Smart Trolley Checkout Sequence.gif"
@@ -76,7 +84,10 @@ An automated shopping and billing system designed to simplify the supermarket ch
 
 <!-- ================= LEARNING ================= -->
 
-<h2>04. Currently Exploring</h2>
+<h2>
+  <img src="https://img.shields.io/badge/04-LEARNING-DB2777?style=flat-square"/>
+  📚 Currently Exploring
+</h2>
 
 - Java Programming
 - Data Structures & Algorithms
@@ -87,7 +98,10 @@ An automated shopping and billing system designed to simplify the supermarket ch
 
 <!-- ================= EXPERIENCE ================= -->
 
-<h2>05. Professional Experience</h2>
+<h2>
+  <img src="https://img.shields.io/badge/05-CAREER-CA8A04?style=flat-square"/>
+  💼 Professional Experience
+</h2>
 
 **Process Associate — Ntrust Infotech**
 
@@ -99,7 +113,10 @@ Working in lease abstraction, focusing on extracting lease information, data val
 
 <!-- ================= CONNECT ================= -->
 
-<h2>06. Let's Connect</h2>
+<h2>
+  <img src="https://img.shields.io/badge/06-CONNECT-2563EB?style=flat-square"/>
+  🤝 Let's Connect
+</h2>
 
 <p>
   <a href="https://linkedin.com/in/indra-esakkiammal-r-68aa95290">
