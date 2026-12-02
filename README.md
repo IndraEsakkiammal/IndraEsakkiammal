@@ -98,7 +98,7 @@ An automated shopping and billing system designed to simplify the supermarket ch
 ---
 <!-- ================= LEETCODE ================= -->
 <h2>
-  <img src="https://img.shields.io/badge/05%20%7C%20LEETCODE%20PROGRESS-F59E0B?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/05%20%7C%20LEETCODE%20PROGRESS-E11D75?style=for-the-badge" />
 </h2>
 
 <p align="center">
@@ -126,7 +126,7 @@ Working in lease abstraction, focusing on extracting lease information, data val
 <!-- ================= CONNECT ================= -->
 
 <h2>
-  <img src="https://img.shields.io/badge/06%20%7C%20LET'S%20CONNECT-CA8A04?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/06%20%7C%20LET'S%20CONNECT-0D9488?style=for-the-badge" />
 </h2>
 
 <p>
