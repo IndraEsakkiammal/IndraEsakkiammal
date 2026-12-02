@@ -89,10 +89,14 @@ An automated shopping and billing system designed to simplify the supermarket ch
   📚 Currently Exploring
 </h2>
 
-- Java Programming
-- Data Structures & Algorithms
-- Problem Solving
-- Software Engineering Fundamentals
+
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/DSA-7C3AED?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Problem_Solving-0D9488?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Software_Engineering-DB2777?style=for-the-badge"/>
+</p>
+
 
 ---
 
