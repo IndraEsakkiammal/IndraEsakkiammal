@@ -53,6 +53,6 @@ An RFID-based automated shopping and billing system designed to simplify the sup
 </td>
 <td width="45%" align="center">
 
-<img src="C:\Users\LENOVO\Downloads\smart-trolley-animation.gif" width="100%" alt="Smart Trolley animation"/>
+<img src="./smart-trolley-animation.gif" width="100%" alt="Smart Trolley animation"/>
 
 </td>
