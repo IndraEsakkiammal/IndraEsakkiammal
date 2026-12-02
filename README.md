@@ -91,7 +91,7 @@ An automated shopping and billing system designed to simplify the supermarket ch
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
   <img src="https://img.shields.io/badge/DSA-7C3AED?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Problem_Solving-0D9488?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Software_Engineering-DB2777?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Software_Engineering-E11D75?style=for-the-badge"/>
 </p>
 
 
@@ -130,9 +130,9 @@ Working in lease abstraction, focusing on extracting lease information, data val
 </h2>
 
 <p>
-  <a href="https://linkedin.com/in/indra-esakkiammal-r-68aa95290">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+  <a href="https://www.linkedin.com/in/rindra-esakkiammal/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
   <a href="https://github.com/IndraEsakkiammal">
     <img src="https://img.shields.io/badge/GitHub-Follow-1D4ED8?style=for-the-badge&logo=github&logoColor=white" />
