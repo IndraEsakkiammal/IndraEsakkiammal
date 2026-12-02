@@ -34,8 +34,7 @@ My professional experience in data extraction and quality validation, combined w
 <!-- ================= TECH STACK ================= -->
 
 <h2>
-  <img src="https://img.shields.io/badge/02-TECH%20STACK-0891B2?style=flat-square"/>
-  🛠️ Technologies & Tools
+  <img src="https://img.shields.io/badge/02%20%7C%20TECHNOLOGIES%20%26%20TOOLS-0D9488?style=for-the-badge" />
 </h2>
 
 <p>
@@ -48,8 +47,7 @@ My professional experience in data extraction and quality validation, combined w
 
 
 <h2>
-  <img src="https://img.shields.io/badge/03-PROJECTS-0D9488?style=flat-square"/>
-  🚀 Featured Project
+  <img src="https://img.shields.io/badge/03%20%7C%20FEATURED%20PROJECT-EA580C?style=for-the-badge" />
 </h2>
 
 <img align="right"
@@ -85,8 +83,7 @@ An automated shopping and billing system designed to simplify the supermarket ch
 <!-- ================= LEARNING ================= -->
 
 <h2>
-  <img src="https://img.shields.io/badge/04-LEARNING-DB2777?style=flat-square"/>
-  📚 Currently Exploring
+  <img src="https://img.shields.io/badge/04%20%7C%20CURRENTLY%20EXPLORING-2563EB?style=for-the-badge" />
 </h2>
 
 
@@ -103,8 +100,7 @@ An automated shopping and billing system designed to simplify the supermarket ch
 <!-- ================= EXPERIENCE ================= -->
 
 <h2>
-  <img src="https://img.shields.io/badge/05-CAREER-CA8A04?style=flat-square"/>
-  💼 Professional Experience
+  <img src="https://img.shields.io/badge/05%20%7C%20PROFESSIONAL%20EXPERIENCE-DB2777?style=for-the-badge" />
 </h2>
 
 **Process Associate — Ntrust Infotech**
@@ -118,8 +114,7 @@ Working in lease abstraction, focusing on extracting lease information, data val
 <!-- ================= CONNECT ================= -->
 
 <h2>
-  <img src="https://img.shields.io/badge/06-CONNECT-2563EB?style=flat-square"/>
-  🤝 Let's Connect
+  <img src="https://img.shields.io/badge/06%20%7C%20LET'S%20CONNECT-CA8A04?style=for-the-badge" />
 </h2>
 
 <p>
