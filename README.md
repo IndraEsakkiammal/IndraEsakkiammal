@@ -42,11 +42,16 @@ My professional experience in data extraction and quality validation, combined w
 <!-- ================= PROJECTS ================= -->
 
 
-<h2>🚀 Featured Project</h2>
+<h2>🚀 03. Featured Project</h2>
+
+<img align="right"
+     src="./Animated Smart Trolley Checkout Sequence.gif"
+     width="220"
+     alt="Smart Trolley animation" />
 
 <h3>🛒 Smart Trolley</h3>
 
-<p><strong>RFID-Based Automated Billing System</strong></p>
+<strong>RFID-Based Automated Billing System</strong>
 
 An automated shopping and billing system designed to simplify the supermarket checkout experience using RFID technology.
 
@@ -58,17 +63,15 @@ An automated shopping and billing system designed to simplify the supermarket ch
 
 **Technologies Used**
 
+<p>
 <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white"/>
 <img src="https://img.shields.io/badge/RFID-2563EB?style=flat-square"/>
 <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
 <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white"/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-
-<p align="right">
-  <img src="./Animated Smart Trolley Checkout Sequence.gif"
-       width="280"
-       alt="Smart Trolley demonstration"/>
 </p>
+
+<br clear="right"/>
 
 
 <!-- ================= LEARNING ================= -->
