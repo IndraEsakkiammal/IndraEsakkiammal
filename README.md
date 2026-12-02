@@ -88,7 +88,7 @@ An automated shopping and billing system designed to simplify the supermarket ch
 
 
 <p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-10B981?style=for-the-badge&logo=openjdk&logoColor=white"/>
   <img src="https://img.shields.io/badge/DSA-7C3AED?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Problem_Solving-0D9488?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Software_Engineering-E11D75?style=for-the-badge"/>
@@ -98,7 +98,7 @@ An automated shopping and billing system designed to simplify the supermarket ch
 ---
 <!-- ================= LEETCODE ================= -->
 <h2>
-  <img src="https://img.shields.io/badge/05%20%7C%20LEETCODE%20PROGRESS-E11D75?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/05%20%7C%20LEETCODE%20PROGRESS-0D9488?style=for-the-badge" />
 </h2>
 
 <p align="center">
@@ -126,7 +126,7 @@ Working in lease abstraction, focusing on extracting lease information, data val
 <!-- ================= CONNECT ================= -->
 
 <h2>
-  <img src="https://img.shields.io/badge/06%20%7C%20LET'S%20CONNECT-0D9488?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/06%20%7C%20LET'S%20CONNECT-A855F7?style=for-the-badge" />
 </h2>
 
 <p>
