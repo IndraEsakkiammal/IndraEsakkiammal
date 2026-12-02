@@ -3,14 +3,14 @@
 <h2 align="center">I'm Indra Esakkiammal R </h2>
 
 <p align="center">
-  An aspiring software engineer turning curiosity into code 
+  An aspiring software developer turning curiosity into code 
   and logic into solutions.
 </p>
 
 <br clear="right" />
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ASPIRING-SOFTWARE%20ENGINEER-2563EB?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/ASPIRING-DEVELOPER%20-2563EB?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/FOCUSED%20ON-JAVA%20%26%20DSA-1D4ED8?style=for-the-badge"/>
 </p>
 
