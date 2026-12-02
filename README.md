@@ -90,7 +90,7 @@ An automated shopping and billing system designed to simplify the supermarket ch
 <p>
   <img src="https://img.shields.io/badge/Java-10B981?style=for-the-badge&logo=openjdk&logoColor=white"/>
   <img src="https://img.shields.io/badge/DSA-7C3AED?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Problem_Solving-0D9488?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Problem_Solving-84CC16?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Software_Engineering-E11D75?style=for-the-badge"/>
 </p>
 
@@ -98,7 +98,7 @@ An automated shopping and billing system designed to simplify the supermarket ch
 ---
 <!-- ================= LEETCODE ================= -->
 <h2>
-  <img src="https://img.shields.io/badge/05%20%7C%20LEETCODE%20PROGRESS-0D9488?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/05%20%7C%20LEETCODE%20PROGRESS-DC2626?style=for-the-badge" />
 </h2>
 
 <p align="center">
