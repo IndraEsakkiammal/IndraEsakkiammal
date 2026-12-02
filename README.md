@@ -96,6 +96,18 @@ An automated shopping and billing system designed to simplify the supermarket ch
 
 
 ---
+<!-- ================= LEETCODE ================= -->
+<h2>
+  <img src="https://img.shields.io/badge/05%20%7C%20LEETCODE%20PROGRESS-F59E0B?style=for-the-badge" />
+</h2>
+
+<p align="center">
+  <a href="https://leetcode.com/u/rindraesakkiammal/">
+    <img src="https://leetcard.jacoblin.cool/rindraesakkiammal?theme=nord&font=Khmer" alt="LeetCode Stats" />
+  </a>
+</p>
+
+
 
 <!-- ================= EXPERIENCE ================= -->
 
