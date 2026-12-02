@@ -1,31 +1,23 @@
-
-<!-- ================= HEADER ================= -->
-
-<h1 align="center">
-  Hello, World! 👋
-</h1>
-
-<h1 align="center">
-  I'm Indra Esakkiammal R 
-</h1>
-
-<h3 align="center">
-  An aspiring software engineer turning curiosity into code
-  and logic into solutions.
-</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/ASPIRING-SOFTWARE%20ENGINEER-2563EB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/FOCUSED%20ON-JAVA%20%26%20DSA-1D4ED8?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <a href="https://github.com/IndraEsakkiammal">GitHub</a>
-  &nbsp; • &nbsp;
-  <a href="https://linkedin.com/in/indra-esakkiammal-r-68aa95290">LinkedIn</a>
-</p>
-
----
+<table>
+  <tr>
+    <td width="65%" valign="middle">
+      <h1>Hello, World! 👋</h1>
+      <h1>I'm Indra Esakkiammal R.</h1>
+      <h3>
+        An aspiring software engineer turning curiosity
+        into code and logic into solutions.
+      </h3>
+      <p>
+        <a href="https://linkedin.com/in/indra-esakkiammal-r-68aa95290">LinkedIn</a>
+        &nbsp; • &nbsp;
+        <a href="https://github.com/IndraEsakkiammal">GitHub</a>
+      </p>
+    </td>
+    <td width="35%" align="center">
+      <img src="./casual.jpg" width="250" alt="Programmer illustration" />
+    </td>
+  </tr>
+</table>
 
 <!-- ================= ABOUT ================= -->
 
