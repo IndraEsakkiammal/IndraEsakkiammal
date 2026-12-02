@@ -41,43 +41,35 @@ My professional experience in data extraction and quality validation, combined w
 
 <!-- ================= PROJECTS ================= -->
 
-<h2>03. Featured Project</h2>
 
-<table>
-<tr>
-<td width="55%" valign="middle">
+<h2>🚀 Featured Project</h2>
 
 <h3>🛒 Smart Trolley</h3>
 
-**RFID-Based Automated Billing System**
+<p><strong>RFID-Based Automated Billing System</strong></p>
 
 An automated shopping and billing system designed to simplify the supermarket checkout experience using RFID technology.
-<img src="./Animated Smart Trolley Checkout Sequence.gif"
-     width="100%"
-     alt="Smart Trolley animation" />
 
 **Key Features**
-
 - RFID-based product identification.
 - Scan once to add an item and scan again to remove it.
 - MySQL integration for maintaining and updating stock quantities.
 - LCD interface for displaying billing information.
 
-**Technologies**
+**Technologies Used**
 
-Arduino · RFID · HTML · CSS · MySQL
+<img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white"/>
+<img src="https://img.shields.io/badge/RFID-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
 
-</td>
+<p align="right">
+  <img src="./Animated Smart Trolley Checkout Sequence.gif"
+       width="280"
+       alt="Smart Trolley demonstration"/>
+</p>
 
-<td width="45%" align="center" valign="middle">
-
-<img src="./smart-trolley-animation.gif" width="100%" alt="Smart Trolley RFID billing illustration" />
-
-</td>
-</tr>
-</table>
-
----
 
 <!-- ================= LEARNING ================= -->
 
