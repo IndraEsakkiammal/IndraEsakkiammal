@@ -10,7 +10,7 @@
 <br clear="right" />
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ASPIRING-DEVELOPER%20-2563EB?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/ASPIRING-JAVADEVELOPER%20-2563EB?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/FOCUSED%20ON-JAVA%20%26%20DSA-1D4ED8?style=for-the-badge"/>
 </p>
 
