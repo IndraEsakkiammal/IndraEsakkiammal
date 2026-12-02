@@ -17,8 +17,8 @@
 <!-- ================= ABOUT ================= -->
 
 <h2>
-  <img src="https://img.shields.io/badge/01-ABOUT%20ME-7C3AED?style=flat-square"/>
-  ✨ About Me</h2>
+  <img src="https://img.shields.io/badge/✨_About_Me-8B5CF6?style=for-the-badge" alt="About Me"/>
+</h2>
 
 I'm a BCA graduate currently pursuing my MCA at the University of Madras, with a growing interest in software engineering.
 
